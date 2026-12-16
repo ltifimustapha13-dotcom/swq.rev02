@@ -1,0 +1,6 @@
+# Files for other hosts, not needed on Vercel
+api/visits.php
+api/data
+_worker.js
+_headers
+.htaccess
